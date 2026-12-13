@@ -1,0 +1,4 @@
+{
+  "prefix": "/path/to/gpu-python-env",
+  "note": "Interpreter environment for GPU (PINN) sandbox solves only: Python >= 3.10 with CUDA PyTorch, NumPy and SciPy. It is mounted read-only at /opt/gpu-env inside the sandbox. The PDE_RSI_GPU_ENV environment variable overrides this prefix."
+}

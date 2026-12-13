@@ -1,0 +1,10 @@
+{
+  "protocol": "bedrock_converse",
+  "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com",
+  "api_key_env": "AWS_BEARER_TOKEN_BEDROCK",
+  "api_key_file": ".runtime/secrets/bedrock_api_key",
+  "max_output_tokens": 32000,
+  "temperature": null,
+  "response_format": "none",
+  "model": "us.openai.gpt-5.5"
+}

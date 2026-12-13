@@ -1,0 +1,12 @@
+RSI-PDEbench
+Copyright (c) 2026 The RSI-PDEbench Authors
+
+The code and documents in this repository are released under the MIT License (LICENSE).
+
+Third-party data. This licence does not cover data derived from the
+DiffusionPDE test set (Huang et al., 2024), which this repository does not
+contain: the inputs that scripts/extract_inventory_inputs.py extracts for
+Burgers with random initial data, Darcy flow, Poisson with random forcing,
+Helmholtz and Navier-Stokes vorticity, and the cases, references and images
+computed from them. That material keeps the DiffusionPDE licence,
+CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).
